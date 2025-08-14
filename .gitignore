@@ -1,0 +1,10 @@
+﻿# Ignore everything
+*
+
+# Keep only these
+!.gitignore
+!Models/**
+!Controllers/**
+!Migrations/**
+!EmployeeProjectTrackerCFAPI/Program.cs
+!Program.cs
