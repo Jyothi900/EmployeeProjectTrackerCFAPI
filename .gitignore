@@ -1,10 +1,43 @@
-﻿# Ignore everything
-*
+﻿# Build results
+bin/
+obj/
 
-# Keep only these
-!.gitignore
-!Models/**
-!Controllers/**
-!Migrations/**
-!EmployeeProjectTrackerCFAPI/Program.cs
-!Program.cs
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache/options
+.vs/
+
+# Logs
+*.log
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# Temporary files
+~$*
+*.tmp
+*.temp
+
+# Entity Framework Migrations binary snapshot files
+*Migrations/*.Designer.cs
+
+# Other
+*.db
+*.sqlite
+
+# Ignore WeatherForecast.cs
+WeatherForecast.cs
+
+# Ignore Properties folder
+Properties/
+# Ignore WeatherForecast model & controller
+WeatherForecast.cs
+Controllers/WeatherForecastController.cs
+
+# Ignore Properties folder
+Properties/
